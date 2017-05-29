@@ -1,5 +1,9 @@
 # concetti imparati
 In questo esercizio ho imparato  a creare e usare i THREAD,come generare numeri random,cosa sono i monitor e cosa molto importante confrontarmi su github con i miei compagni di classe.
+# thread
+Un thread è una sequenza di istruzioni di un programma in corso di esecuzione. Praticamente il flusso esecutivo di un un processo viene scomposto in più più flussi concorrenti .
+
+
 # monitor
 I monitor sono oggetti che gestiscono attività di coordinamento e di accesso alle variabili tra più THREADs.
 Nei monitor il programmatore definisce la regione critica mentre il compilatore inserisce il codice necessario al controllo degli accessi.
