@@ -10,6 +10,10 @@ Nei monitor il programmatore definisce la regione critica mentre il compilatore 
 Un monitor:
 * protegge i dati da accessi poco strutturati;
 * garantisce che i dati condivisi siano elaborati solo  attraverso interfacce ben definite.
+
+
+
+
 Quindi il monitor definisce la regione critica e mette a disposizione sottoprogrammi che possono accedere a variabili e strutture dati interne a esso: un solo processo(o thread) alla volta può essere attivo entro il monitor e può quindi richiamare queste procedure (in questo caso si dice che il processo è nel monitor).
 Un thread che richiama una procedura di monitor,quando ce ne già un'altro nel monitor,viene bloccato su un' opportuna coda associata al monitor e quando un thread si blocca all'interno del monitor,un'altro thread deve poter accedere al monitor.
 
